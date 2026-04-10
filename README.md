@@ -1,12 +1,11 @@
 <div align="center">
 
-  <!-- TÍTULO ANIMADO -->
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=F97316&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Jefferson+%F0%9F%91%8B;Student+%26+Tech+Enthusiast;Full-Stack+%7C+Mobile+%7C+AI+Vision" alt="Typing SVG" />
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=TU-USUARIO&style=flat-square&color=F97316" alt="Profile views" />
     <img src="https://img.shields.io/badge/Focus-Computer%20Vision%20%26%20AI-blueviolet?style=flat-square" />
     <img src="https://img.shields.io/badge/Location-Tacna%2C%20Per%C3%BA-green?style=flat-square" />
+    <img src="https://img.shields.io/badge/Status-Building%20things-F97316?style=flat-square" />
   </p>
 
 </div>
@@ -21,6 +20,7 @@
 👁️  Passionate about Computer Vision, body recognition & camera control
 🌱  Always learning new tools and technologies
 🤝  Open to collaborate on cool and innovative projects
+☕  A good cup of coffee and Claude — a solid way to start the day
 ```
 
 ---
@@ -33,6 +33,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
@@ -62,12 +63,25 @@
 
 ### OS & Tools
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Linux%20Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
   <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
   <img src="https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge&logo=obs-studio&logoColor=white" />
+</p>
+
+---
+
+## 🤖 AI Agents I Work With
+
+> Tools I integrate into my daily development workflow
+
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenClaw-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kimi%20Code-1A56DB?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </p>
 
 ---
@@ -86,23 +100,10 @@ interests = [
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iovargasjeff&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iovargasjeff&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=iovargasjeff&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
 ## 📫 Connect with me
 
 <p align="center">
-  <a href="iovargasjeff@gmail.com">
+  <a href="mailto:iovargasjeff@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/jefferson-vargas-7b796b401/">
